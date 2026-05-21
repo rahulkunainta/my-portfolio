@@ -1,0 +1,91 @@
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer{
+
+  width:100%;
+
+  background:#050e1d;
+
+  color:#fff;
+
+  padding:40px 20px;
+
+  min-height:120px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  position:relative;
+
+  z-index:5;
+}
+
+/* TEXT */
+
+.footer p{
+
+  text-align:center;
+
+  width:100%;
+  max-width:350px;
+
+  font-size:15px;
+
+  padding-bottom:10px;
+
+  border-bottom:
+  1px solid rgba(255,255,255,0.08);
+
+  transition:.3s ease;
+}
+
+/* HOVER */
+
+.footer p:hover{
+
+  color:#38bdf8;
+
+  border-color:#38bdf8;
+}
+
+/* =========================================
+   1440px LAPTOP FOOTER FIX
+========================================= */
+
+@media (min-width:1200px) and (max-width:1500px){
+
+  .footer{
+
+    width:100%;
+
+    min-height:140px;
+
+    padding:45px 20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+    z-index:20;
+  }
+
+  .footer p{
+
+    width:100%;
+    max-width:420px;
+
+    text-align:center;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    padding-bottom:12px;
+  }
+
+}

@@ -1,0 +1,135 @@
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: none;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
+  transition: 0.6s;
+}
+
+.btn:hover::before {
+  left: 100%;
+}
+
+.primary-btn {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.primary-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+}
+
+.secondary-btn {
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.secondary-btn:hover {
+  background: #38bdf8;
+  color: #020617;
+}
+
+#progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: #38bdf8;
+  z-index: 99999;
+}
+
+.scroll-top-btn {
+  position: fixed;
+  right: clamp(20px, 2.5vw, 35px);
+  bottom: clamp(20px, 2.5vw, 40px);
+   text-decoration: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+ 
+  /* background: linear-gradient(135deg, #0ea5e9, #2563eb); */
+  color: #38bdf8;
+  background-color: #38bff800;
+  /* font-size: 18px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(40px) scale(0.8);
+  transition: all .45s ease;
+}
+
+.scroll-top-btn:hover{
+  border: 2px solid #38bdf8 ;
+  color: #020617;
+   
+}
+
+.scroll-top-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.cursor-dot,
+.cursor-outline {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;         
+  z-index: 999999;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease, width 0.3s ease, height 0.3s ease;
+}
+
+.cursor-dot {
+  width: 5px;
+  height: 5px;
+  background: #38bdf8;
+  z-index: 9999999;
+}
+
+.cursor-outline {
+  width: 33px;
+  height: 33px;
+  border: 2px solid #38bdf8;
+  background: transparent;
+  
+  z-index: 9999998;
+}
+
+.cursor-outline.cursor-hover {
+  width: 22px;
+  height: 22px;
+  background: rgba(56, 189, 248, 0.15);
+  border-color: #38bdf8;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.6);
+}
+
+.cursor-dot.cursor-hover {
+  width: 6px;
+  height: 6px;
+  background: #fff;
+}
+ 

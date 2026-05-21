@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading Portfolio...</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      width:100%;
+      height:100vh;
+      overflow:hidden;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:
+      radial-gradient(circle at center,
+      #07111f 0%,
+      #050b16 45%,
+      #02060d 100%);
+      font-family:'Poppins',sans-serif;
+    }
+
+    .splash-screen{
+      width:100%;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .splash-content{
+      text-align:center;
+      width:min(500px,85%);
+    }
+  
+    lottie-player{
+      width:260px;
+      height:260px;
+      margin:auto;
+
+      filter:
+      drop-shadow(0 0 20px #38bdf8)
+      drop-shadow(0 0 40px rgba(56,189,248,.5));
+
+      animation: floatBot 3s ease-in-out infinite;
+    }
+
+    @keyframes floatBot{
+      0%{
+        transform:translateY(0px);
+      }
+
+      50%{
+        transform:translateY(-12px);
+      }
+
+      100%{
+        transform:translateY(0px);
+      }
+    }
+ 
+    .loader-line{
+      position:relative;
+      width:100%;
+      height:4px;
+      margin-top:10px;
+      border-radius:999px;
+      overflow:hidden;
+      background:rgba(255,255,255,.08);
+
+      box-shadow:
+      0 0 15px rgba(56,189,248,.08);
+    }
+
+    .loader-glow{
+      position:absolute;
+      left:-40%;
+      top:0;
+      width:40%;
+      height:100%;
+      border-radius:999px;
+
+      background:
+      linear-gradient(
+      90deg,
+      transparent,
+      #38bdf8,
+      #67e8f9,
+      transparent);
+
+      box-shadow:
+      0 0 20px #38bdf8,
+      0 0 40px #38bdf8;
+
+      animation: loaderMove 2s ease-in-out infinite;
+    }
+
+    @keyframes loaderMove{
+
+      0%{
+        left:-40%;
+      }
+
+      100%{
+        left:120%;
+      }
+
+    }
+ 
+
+    .loading-text{
+      color:#cbd5e1;
+      margin-top:25px;
+      letter-spacing:3px;
+      font-size:.9rem;
+      text-transform:uppercase;
+
+      animation:pulse 1.5s infinite;
+    }
+
+    @keyframes pulse{
+
+      0%{
+        opacity:.4;
+      }
+
+      50%{
+        opacity:1;
+      }
+
+      100%{
+        opacity:.4;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="splash-screen">
+
+  <div class="splash-content">
+
+    <lottie-player
+      src="./assets/icons/live-chatbot.json"
+      background="transparent"
+      speed="1"
+      loop
+      autoplay>
+    </lottie-player>
+
+    <div class="loader-line">
+      <div class="loader-glow"></div>
+    </div>
+
+    <p class="loading-text">
+      Loading Portfolio...
+    </p>
+
+  </div>
+
+</div>
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<script>
+
+  window.addEventListener("load",()=>{
+
+    setTimeout(()=>{
+
+      window.location.href="index.html";
+
+    },3000);
+
+  });
+
+</script>
+
+</body>
+</html>
