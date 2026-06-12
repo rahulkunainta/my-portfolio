@@ -1,3 +1,4 @@
+ 
 const toggleBtn = document.querySelector(".toggle-btn");
 const floatingMenu = document.querySelector(".floating-menu");
 const toggleIcon = toggleBtn.querySelector("i");
@@ -24,9 +25,7 @@ document.querySelectorAll(".menu-item").forEach(item => {
   });
 });
 
-window.addEventListener("load", () => {
-  document.body.style.opacity = "1";
-});
+ 
 
 const hiddenElements = document.querySelectorAll(".hidden");
 const observer = new IntersectionObserver((entries) => {
@@ -522,3 +521,26 @@ if (window.innerWidth <= 768) {
     updateCards();
   });
 }
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const resumeModal = document.getElementById("resumeModal");
+  const viewResumeBtn = document.getElementById("viewResumeBtn");
+  const closeResume = document.getElementById("closeResume");
+
+  function openModal(e) {
+    e.preventDefault();
+    resumeModal.style.display = "flex";
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal() {
+    resumeModal.style.display = "none";
+    document.body.style.overflow = "auto";
+  }
+
+  viewResumeBtn.addEventListener("click", openModal);
+  closeResume.addEventListener("click", closeModal);
+
+});
