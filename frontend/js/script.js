@@ -40,7 +40,7 @@ hiddenElements.forEach((el) => observer.observe(el));
 
 const typingText = document.getElementById("typing-text");
 if (typingText) {
-  const text = `I'm Rahul Kunainta, a passionate and visionary Java Full Stack Developer dedicated to engineering scalable, secure, and high-performance web applications that deliver seamless digital experiences for modern users and enterprises. With strong expertise in Java, Spring Boot, Hibernate, REST APIs, MySQL, Java EE, HTML, CSS, JavaScript, and React, I specialize in crafting immersive frontend interfaces and architecting robust backend systems with clean, optimized, and maintainable code.`;
+  const text = `I'm Rahul Kunainta, a Java Full Stack Developer driven by one idea: great technology should feel as good as it works. I turn concepts into polished, scalable, and secure digital products by combining powerful Java-based architectures with modern, engaging interfaces and cloud technologies. With expertise in Java, Spring Boot, Hibernate, REST APIs, MySQL, Java EE, HTML, CSS, JavaScript, React, and AWS, I build everything from robust backend systems to immersive user experiences and cloud-ready applications. For me, every project is more than code—it's an opportunity to create something useful, memorable, and built to last.`;
 
   let index = 0;
   function typeParagraph() {
