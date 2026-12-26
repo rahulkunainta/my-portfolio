@@ -1,0 +1,5 @@
+flowchart LR
+  URL --> Q{path}
+  Q -->|/| Home
+  Q -->|other| NotFound
+  Home -->|hash links| Sections[home, about, showcase, contact]

@@ -1,0 +1,7 @@
+flowchart TD
+  AppRoutes --> MainLayout & NotFound
+  MainLayout --> ScrollProgress & FloatingNavigation & Header & Home & ScrollToTop & CustomCursor
+  Home --> HeroSection & AboutSection & ProjectsSection & ContactSection
+  AboutSection --> AboutCards & ResumeModal
+  ProjectsSection --> ProjectCard & CertificatesSection & TechStack
+  CertificatesSection --> CertificatePopup
