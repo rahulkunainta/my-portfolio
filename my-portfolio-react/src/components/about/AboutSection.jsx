@@ -6,7 +6,7 @@ import useTypingEffect from '../../hooks/useTypingEffect';
 import useRevealOnView from '../../hooks/useRevealOnView';
 import { aboutText } from '../../data/about';
 
-const resumePath = "/assets/resume/Rahul's Resume.pdf";
+const resumePath = `${import.meta.env.BASE_URL}assets/resume/${encodeURIComponent("Rahul's Resume.pdf")}`;
 
 export default function AboutSection() {
   const [resume, setResume] = useState(false);
@@ -51,6 +51,7 @@ export default function AboutSection() {
             </div>
 
             <div className="about-buttons">
+              {/* View Resume */}
               <button
                 type="button"
                 className="about-btn primary-about-btn"
@@ -60,9 +61,11 @@ export default function AboutSection() {
                 <i className="fa-solid fa-eye"></i>{" "}
                 View Resume
               </button>
+
+              {/* Download Resume */}
               <a
                 href={resumePath}
-                download="Rahul's Resume.pdf"
+                download="Rahul-Resume.pdf"
                 className="about-btn secondary-about-btn"
               >
                 <i className="fa-solid fa-download"></i>{" "}
@@ -82,8 +85,7 @@ export default function AboutSection() {
                 loop
                 autoplay
                 className="developer-lottie"
-              >
-              </lottie-player>
+              />
             </div>
           </div>
         </div>
@@ -91,7 +93,6 @@ export default function AboutSection() {
         <AboutCards />
       </section>
 
-      {/* Resume Modal */}
       {resume && (
         <ResumeModal
           onClose={() => setResume(false)}
