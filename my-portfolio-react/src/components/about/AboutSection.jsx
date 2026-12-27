@@ -6,7 +6,7 @@ import useTypingEffect from '../../hooks/useTypingEffect';
 import useRevealOnView from '../../hooks/useRevealOnView';
 import { aboutText } from '../../data/about';
 
-const resumePath = "/assets/resume/Rahul%27s%20Resume.pdf";
+const resumePath = "/assets/resume/Rahul's Resume.pdf";
 
 export default function AboutSection() {
   const [resume, setResume] = useState(false);
@@ -62,7 +62,7 @@ export default function AboutSection() {
               </button>
               <a
                 href={resumePath}
-                download="Rahul-Resume.pdf"
+                download="Rahul's Resume.pdf"
                 className="about-btn secondary-about-btn"
               >
                 <i className="fa-solid fa-download"></i>{" "}
