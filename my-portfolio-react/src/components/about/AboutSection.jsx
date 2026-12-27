@@ -40,11 +40,11 @@ export default function AboutSection() {
       </div>
 
 <div className="about-buttons">
-  <a href="#" className="about-btn primary-about-btn" id="viewResumeBtn" onClick={(e) => { e.preventDefault(); setResume(true); }}>
+  <a href="/assets/resume/Rahul's Resume.pdf" className="about-btn primary-about-btn" id="viewResumeBtn" onClick={(e) => { e.preventDefault(); setResume(true); }}>
     <i className="fa-solid fa-eye"></i>{" "}
 View Resume
   </a>{" "}
-<a href="/assets/resume/RAHUL_KUNAINTA_RESUME.pdf" download className="about-btn secondary-about-btn">
+<a href="/assets/resume/Rahul's Resume.pdf" download className="about-btn secondary-about-btn">
     <i className="fa-solid fa-download"></i>{" "}
 Download
   </a>
